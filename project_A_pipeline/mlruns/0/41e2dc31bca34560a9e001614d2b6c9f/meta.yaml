@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/mac/mlsecops_portfolio/project_A_pipeline/mlruns/0/41e2dc31bca34560a9e001614d2b6c9f/artifacts
+end_time: 1761254647965
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 41e2dc31bca34560a9e001614d2b6c9f
+run_name: caring-mouse-651
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761254647954
+status: 3
+tags: []
+user_id: mac

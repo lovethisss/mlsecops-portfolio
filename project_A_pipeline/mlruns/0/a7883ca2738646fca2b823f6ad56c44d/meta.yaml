@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/mac/mlsecops_portfolio/project_A_pipeline/mlruns/0/a7883ca2738646fca2b823f6ad56c44d/artifacts
+end_time: 1761254649733
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a7883ca2738646fca2b823f6ad56c44d
+run_name: skittish-lark-920
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761254647966
+status: 3
+tags: []
+user_id: mac

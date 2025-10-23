@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/mac/mlsecops_portfolio/project_A_pipeline/mlruns/0/6907b2dde2a64e22a39dfa1dc611506c/artifacts
+end_time: 1761252982455
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 6907b2dde2a64e22a39dfa1dc611506c
+run_name: adaptable-gnu-136
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761252980717
+status: 3
+tags: []
+user_id: mac

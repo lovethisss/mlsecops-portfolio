@@ -1,0 +1,10 @@
+artifact_location: file:///Users/mac/mlsecops_portfolio/project_A_pipeline/mlruns/0/models/m-09a81b280ba944b6b47abff1758d1b11/artifacts
+creation_timestamp: 1761254647974
+experiment_id: '0'
+last_updated_timestamp: 1761254649731
+model_id: m-09a81b280ba944b6b47abff1758d1b11
+model_type: null
+name: rf_model
+source_run_id: a7883ca2738646fca2b823f6ad56c44d
+status: 2
+status_message: null

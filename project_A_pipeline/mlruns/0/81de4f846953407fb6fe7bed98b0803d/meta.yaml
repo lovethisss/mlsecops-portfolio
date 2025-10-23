@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/mac/mlsecops_portfolio/project_A_pipeline/mlruns/0/81de4f846953407fb6fe7bed98b0803d/artifacts
+end_time: 1761252980716
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 81de4f846953407fb6fe7bed98b0803d
+run_name: polite-tern-631
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761252980702
+status: 3
+tags: []
+user_id: mac
